@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="903" viewBox="0 0 1260 903" role="img" aria-labelledby="title desc">
+  <title id="title">强宇宙监督猜想研究路线，按来源分解的主观估分</title>
+  <desc id="desc">原题未解决。正面路线七项加权约 42 分，满分 100。前人约 11、GPT 约 16、Claude 约 15，其余约 58 未计入。双端近 Kerr 及寻找稳定裸奇点两条路线另列。图后附权重、证据和缺口。</desc>
+  <rect width="1260" height="903" rx="16" fill="#f8faf9"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#192e35">
+    <text x="32" y="51" text-anchor="start" font-size="31" fill="#192e35" font-weight="bold">强宇宙监督猜想</text>
+    <text x="287" y="49" text-anchor="start" font-size="20" fill="#52636a">原题未解决   /   2026-12-30</text>
+    <text x="1007" y="49" text-anchor="end" font-size="21" fill="#52636a">正面路线主观估分</text>
+    <text x="1227" y="53" text-anchor="end" font-size="34" fill="#192e35" font-weight="bold">约 42 / 100</text>
+    <rect x="32" y="78" width="128.69" height="56" fill="#68747B"/>
+    <text x="96.3448" y="114" text-anchor="middle" font-size="22" fill="#fff" font-weight="bold">前人  11</text>
+    <rect x="160.69" y="78" width="192.795" height="56" fill="#105C47"/>
+    <text x="257.087" y="114" text-anchor="middle" font-size="22" fill="#fff" font-weight="bold">GPT  16</text>
+    <rect x="353.485" y="78" width="175.094" height="56" fill="#D97757"/>
+    <text x="441.032" y="114" text-anchor="middle" font-size="22" fill="#351F14" font-weight="bold">Claude  15</text>
+    <rect x="528.579" y="78" width="699.421" height="56" fill="#E4E9EB"/>
+    <text x="878.29" y="114" text-anchor="middle" font-size="22" fill="#34474F" font-weight="bold">未计入  58</text>
+    <text x="32" y="169" text-anchor="start" font-size="19" fill="#52636a">按下表七项加权，顶栏取整。条长表示分项估分，无法据此推算剩余工期或证明成立的概率。</text>
+    <rect x="970" y="151" width="30" height="20" fill="#105C47"/>
+    <path d="M970 154L973 151 M970 161L980 151 M970 168L987 151 M974 171L994 151 M981 171L1000 152 M988 171L1000 159 M995 171L1000 166" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <text x="1011" y="168" text-anchor="start" font-size="18" fill="#52636a">斜纹为按半计入的部分</text>
+    <rect x="32" y="193" width="1196" height="1" fill="#D9E0E2"/>
+    <text x="32" y="229" text-anchor="start" font-size="22" fill="#192e35" font-weight="bold">正面路线</text>
+    <text x="237" y="228" text-anchor="end" font-size="18" fill="#52636a">权重</text>
+    <text x="264" y="228" text-anchor="middle" font-size="17" fill="#52636a">0</text>
+    <text x="370.5" y="228" text-anchor="middle" font-size="17" fill="#52636a">25</text>
+    <text x="477" y="228" text-anchor="middle" font-size="17" fill="#52636a">50</text>
+    <text x="583.5" y="228" text-anchor="middle" font-size="17" fill="#52636a">75</text>
+    <text x="690" y="228" text-anchor="middle" font-size="17" fill="#52636a">100</text>
+    <text x="794" y="228" text-anchor="end" font-size="18" fill="#52636a">分项估分</text>
+    <text x="833" y="229" text-anchor="start" font-size="21" fill="#105C47" font-weight="bold">GPT</text>
+    <text x="892" y="228" text-anchor="start" font-size="17" fill="#52636a">分值与贡献</text>
+    <text x="1035" y="229" text-anchor="start" font-size="21" fill="#9F401F" font-weight="bold">Claude</text>
+    <text x="1121" y="228" text-anchor="start" font-size="17" fill="#52636a">分值与贡献</text>
+    <text x="32" y="276" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">弱延拓的检测</text>
+    <text x="237" y="276" text-anchor="end" font-size="19" fill="#52636a">8</text>
+    <rect x="264" y="256" width="149.1" height="26" fill="#68747B"/>
+    <rect x="413.1" y="256" width="234.3" height="26" fill="#105C47"/>
+    <rect x="647.4" y="256" width="21.3" height="26" fill="#105C47"/>
+    <path d="M647.4 259L650.4 256 M647.4 266L657.4 256 M647.4 273L664.4 256 M647.4 280L668.7 258.7 M652.4 282L668.7 265.7 M659.4 282L668.7 272.7 M666.4 282L668.7 279.7" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="668.7" y="256" width="21.3" height="26" fill="#E4E9EB"/>
+    <text x="747" y="276" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">95</text>
+    <text x="796" y="275" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="276" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">60</text>
+    <text x="875" y="276" text-anchor="start" font-size="18" fill="#105C47">潮汐积分判据</text>
+    <text x="1063" y="276" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">0</text>
+    <text x="1077" y="276" text-anchor="start" font-size="18" fill="#9F401F">核对电部已足</text>
+    <text x="32" y="330" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">原空间泛型归约</text>
+    <text x="237" y="330" text-anchor="end" font-size="19" fill="#52636a">10</text>
+    <rect x="264" y="310" width="42.6" height="26" fill="#68747B"/>
+    <rect x="306.6" y="310" width="102.24" height="26" fill="#105C47"/>
+    <rect x="408.84" y="310" width="119.28" height="26" fill="#D97757"/>
+    <rect x="528.12" y="310" width="25.56" height="26" fill="#D97757"/>
+    <path d="M528.12 313L531.12 310 M528.12 320L538.12 310 M528.12 327L545.12 310 M528.12 334L552.12 310 M533.12 336L553.68 315.44 M540.12 336L553.68 322.44 M547.12 336L553.68 329.44" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="553.68" y="310" width="136.32" height="26" fill="#E4E9EB"/>
+    <text x="747" y="330" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">68</text>
+    <text x="796" y="329" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="330" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">24</text>
+    <text x="875" y="330" text-anchor="start" font-size="18" fill="#105C47">统一观测上界</text>
+    <text x="1063" y="330" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">34</text>
+    <text x="1077" y="330" text-anchor="start" font-size="18" fill="#9F401F">稠密基准数据</text>
+    <text x="32" y="384" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">受控的快速蓝移</text>
+    <text x="237" y="384" text-anchor="end" font-size="19" fill="#52636a">12</text>
+    <rect x="264" y="364" width="63.9" height="26" fill="#68747B"/>
+    <rect x="327.9" y="364" width="127.8" height="26" fill="#105C47"/>
+    <rect x="455.7" y="364" width="149.1" height="26" fill="#D97757"/>
+    <rect x="604.8" y="364" width="21.3" height="26" fill="#D97757"/>
+    <path d="M604.8 367L607.8 364 M604.8 374L614.8 364 M604.8 381L621.8 364 M604.8 388L626.1 366.7 M609.8 390L626.1 373.7 M616.8 390L626.1 380.7 M623.8 390L626.1 387.7" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="626.1" y="364" width="63.9" height="26" fill="#E4E9EB"/>
+    <text x="747" y="384" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">85</text>
+    <text x="796" y="383" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="384" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">30</text>
+    <text x="875" y="384" text-anchor="start" font-size="18" fill="#105C47">约束脉冲</text>
+    <text x="1063" y="384" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">40</text>
+    <text x="1077" y="384" text-anchor="start" font-size="18" fill="#9F401F">两解传输比较</text>
+    <text x="32" y="438" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">强聚焦与折痕</text>
+    <text x="237" y="438" text-anchor="end" font-size="19" fill="#52636a">20</text>
+    <rect x="264" y="418" width="34.08" height="26" fill="#68747B"/>
+    <rect x="298.08" y="418" width="29.82" height="26" fill="#105C47"/>
+    <path d="M298.08 421L301.08 418 M298.08 428L308.08 418 M298.08 435L315.08 418 M298.08 442L322.08 418 M303.08 444L327.9 419.18 M310.08 444L327.9 426.18 M317.08 444L327.9 433.18 M324.08 444L327.9 440.18" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="327.9" y="418" width="25.56" height="26" fill="#D97757"/>
+    <rect x="353.46" y="418" width="34.08" height="26" fill="#D97757"/>
+    <path d="M353.46 421L356.46 418 M353.46 428L363.46 418 M353.46 435L370.46 418 M353.46 442L377.46 418 M358.46 444L384.46 418 M365.46 444L387.54 421.92 M372.46 444L387.54 428.92 M379.46 444L387.54 435.92 M386.46 444L387.54 442.92" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="387.54" y="418" width="302.46" height="26" fill="#E4E9EB"/>
+    <text x="747" y="438" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">29</text>
+    <text x="796" y="437" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="438" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">7</text>
+    <text x="875" y="438" text-anchor="start" font-size="18" fill="#105C47">角向代价估计</text>
+    <text x="1063" y="438" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">14</text>
+    <text x="1077" y="438" text-anchor="start" font-size="18" fill="#9F401F">波包与张量模型</text>
+    <text x="32" y="492" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">慢蓝移与极端情形</text>
+    <text x="237" y="492" text-anchor="end" font-size="19" fill="#52636a">16</text>
+    <rect x="264" y="472" width="25.56" height="26" fill="#68747B"/>
+    <rect x="289.56" y="472" width="42.6" height="26" fill="#105C47"/>
+    <rect x="332.16" y="472" width="17.04" height="26" fill="#D97757"/>
+    <path d="M332.16 475L335.16 472 M332.16 482L342.16 472 M332.16 489L349.16 472 M332.16 496L349.2 478.96 M337.16 498L349.2 485.96 M344.16 498L349.2 492.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="349.2" y="472" width="340.8" height="26" fill="#E4E9EB"/>
+    <text x="747" y="492" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">20</text>
+    <text x="796" y="491" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="492" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">10</text>
+    <text x="875" y="492" text-anchor="start" font-size="18" fill="#105C47">逆频移积分</text>
+    <text x="1063" y="492" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">4</text>
+    <text x="1077" y="492" text-anchor="start" font-size="18" fill="#9F401F">慢类条件判据</text>
+    <text x="32" y="546" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">过去紧的局部出口</text>
+    <text x="237" y="546" text-anchor="end" font-size="19" fill="#52636a">20</text>
+    <rect x="264" y="526" width="25.56" height="26" fill="#68747B"/>
+    <rect x="289.56" y="526" width="25.56" height="26" fill="#105C47"/>
+    <path d="M289.56 529L292.56 526 M289.56 536L299.56 526 M289.56 543L306.56 526 M289.56 550L313.56 526 M294.56 552L315.12 531.44 M301.56 552L315.12 538.44 M308.56 552L315.12 545.44" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="315.12" y="526" width="17.04" height="26" fill="#D97757"/>
+    <rect x="332.16" y="526" width="17.04" height="26" fill="#D97757"/>
+    <path d="M332.16 529L335.16 526 M332.16 536L342.16 526 M332.16 543L349.16 526 M332.16 550L349.2 532.96 M337.16 552L349.2 539.96 M344.16 552L349.2 546.96" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="349.2" y="526" width="340.8" height="26" fill="#E4E9EB"/>
+    <text x="747" y="546" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">20</text>
+    <text x="796" y="545" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="546" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">6</text>
+    <text x="875" y="546" text-anchor="start" font-size="18" fill="#105C47">类空顶排除</text>
+    <text x="1063" y="546" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">8</text>
+    <text x="1077" y="546" text-anchor="start" font-size="18" fill="#9F401F">局部几何限制</text>
+    <text x="32" y="600" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">囚禁与退化回返</text>
+    <text x="237" y="600" text-anchor="end" font-size="19" fill="#52636a">14</text>
+    <rect x="264" y="580" width="42.6" height="26" fill="#68747B"/>
+    <rect x="306.6" y="580" width="34.08" height="26" fill="#105C47"/>
+    <rect x="340.68" y="580" width="42.6" height="26" fill="#D97757"/>
+    <path d="M340.68 583L343.68 580 M340.68 590L350.68 580 M340.68 597L357.68 580 M340.68 604L364.68 580 M345.68 606L371.68 580 M352.68 606L378.68 580 M359.68 606L383.28 582.4 M366.68 606L383.28 589.4 M373.68 606L383.28 596.4 M380.68 606L383.28 603.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="383.28" y="580" width="306.72" height="26" fill="#E4E9EB"/>
+    <text x="747" y="600" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">28</text>
+    <text x="796" y="599" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="600" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">8</text>
+    <text x="875" y="600" text-anchor="start" font-size="18" fill="#105C47">回返通量恒等式</text>
+    <text x="1063" y="600" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">10</text>
+    <text x="1077" y="600" text-anchor="start" font-size="18" fill="#9F401F">条件回归判据</text>
+    <rect x="32" y="635" width="1196" height="1" fill="#D9E0E2"/>
+    <text x="32" y="678" text-anchor="start" font-size="22" fill="#192e35" font-weight="bold">另列两条路线</text>
+    <text x="264" y="677" text-anchor="start" font-size="19" fill="#52636a">一条研究受限的初值区域，一条尝试构造反例。两行都不加进总分。</text>
+    <text x="32" y="730" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">双端近 Kerr</text>
+    <text x="237" y="730" text-anchor="end" font-size="19" fill="#52636a">—</text>
+    <rect x="264" y="710" width="85.2" height="26" fill="#68747B"/>
+    <rect x="349.2" y="710" width="38.34" height="26" fill="#68747B"/>
+    <path d="M349.2 713L352.2 710 M349.2 720L359.2 710 M349.2 727L366.2 710 M349.2 734L373.2 710 M354.2 736L380.2 710 M361.2 736L387.2 710 M368.2 736L387.54 716.66 M375.2 736L387.54 723.66 M382.2 736L387.54 730.66" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="387.54" y="710" width="42.6" height="26" fill="#105C47"/>
+    <rect x="430.14" y="710" width="68.16" height="26" fill="#D97757"/>
+    <rect x="498.3" y="710" width="76.68" height="26" fill="#D97757"/>
+    <path d="M498.3 713L501.3 710 M498.3 720L508.3 710 M498.3 727L515.3 710 M498.3 734L522.3 710 M503.3 736L529.3 710 M510.3 736L536.3 710 M517.3 736L543.3 710 M524.3 736L550.3 710 M531.3 736L557.3 710 M538.3 736L564.3 710 M545.3 736L571.3 710 M552.3 736L574.98 713.32 M559.3 736L574.98 720.32 M566.3 736L574.98 727.32 M573.3 736L574.98 734.32" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="574.98" y="710" width="115.02" height="26" fill="#E4E9EB"/>
+    <text x="747" y="730" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">73</text>
+    <text x="796" y="729" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="730" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">10</text>
+    <text x="875" y="730" text-anchor="start" font-size="18" fill="#105C47">初始规范估计</text>
+    <text x="1063" y="730" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">34</text>
+    <text x="1077" y="730" text-anchor="start" font-size="18" fill="#9F401F">双时向条件稿</text>
+    <text x="32" y="784" text-anchor="start" font-size="19" fill="#192e35" font-weight="bold">寻找稳定裸奇点</text>
+    <text x="237" y="784" text-anchor="end" font-size="19" fill="#52636a">—</text>
+    <rect x="264" y="764" width="34.08" height="26" fill="#68747B"/>
+    <rect x="298.08" y="764" width="25.56" height="26" fill="#105C47"/>
+    <rect x="323.64" y="764" width="25.56" height="26" fill="#D97757"/>
+    <rect x="349.2" y="764" width="42.6" height="26" fill="#D97757"/>
+    <path d="M349.2 767L352.2 764 M349.2 774L359.2 764 M349.2 781L366.2 764 M349.2 788L373.2 764 M354.2 790L380.2 764 M361.2 790L387.2 764 M368.2 790L391.8 766.4 M375.2 790L391.8 773.4 M382.2 790L391.8 780.4 M389.2 790L391.8 787.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2"/>
+    <rect x="391.8" y="764" width="298.2" height="26" fill="#E4E9EB"/>
+    <text x="747" y="784" text-anchor="end" font-size="22" fill="#192e35" font-weight="bold">30</text>
+    <text x="796" y="783" text-anchor="end" font-size="17" fill="#52636a">/ 100</text>
+    <text x="861" y="784" text-anchor="end" font-size="20" fill="#105C47" font-weight="bold">6</text>
+    <text x="875" y="784" text-anchor="start" font-size="18" fill="#105C47">可延拓特例</text>
+    <text x="1063" y="784" text-anchor="end" font-size="20" fill="#9F401F" font-weight="bold">16</text>
+    <text x="1077" y="784" text-anchor="start" font-size="18" fill="#9F401F">稳定性判据</text>
+    <rect x="32" y="816" width="1196" height="1" fill="#D9E0E2"/>
+    <text x="32" y="851" text-anchor="start" font-size="18" fill="#52636a">各行满分 100。灰色为前人工作，暗绿为 GPT，橘色为 Claude，浅色包含未解部分和未计入的权重。</text>
+    <text x="32" y="880" text-anchor="start" font-size="18" fill="#52636a">复用与核验不重复计分，已撤回的论断计零。分数衡量这套研究路线上的工作，与原题历史难度和数学验收分开。</text>
+  </g>
+</svg>

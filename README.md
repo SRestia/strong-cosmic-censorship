@@ -3,6 +3,8 @@
 
 **原题未解决，研究暂时暂停。** 截至 2026-12-30，尚无完整证明候选，也没有达到原题要求的反例。最接近原题的正面结果是**近固定旋转次极端双端 Kerr 的条件性结论**。一般真空初值能否满足所需条件，仍是主要障碍。
 
+**[项目难度 / Project difficulty](#项目难度--difficulty-in-our-project)　Layer 6-high**　·　GPT **117/120**　·　Claude **114/120**（2026-12-26）
+
 > [!IMPORTANT]
 > **欢迎任何人接着做 · Free to use and build on**
 >
@@ -19,6 +21,12 @@
 > We use the tidal-integral criterion in GPT A0, Proposition 8, from [OP56-025, Strong Cosmic Censorship](https://github.com/SRestia/strong-cosmic-censorship) (2026-12-30). Our contribution is [describe the new work].
 
 [原题与项目约定](work/OP56-025-独立探索-20261230/题面与安排.md) · [文献核对](work/OP56-025-外部查新-20261230/查新报告.md) · [GPT 汇总](work/OP56-025-独立探索-20261230/A/汇总.md) · [Claude 收卷与更正](Claude/work/OP56-025-跨模型接力-20261230/状态.md) · [归约正本 §8](Claude/work/OP56-025-跨模型接力-20261230/R2/归约正本.md)
+
+## 研究路线与贡献
+
+[![强宇宙监督正面路线主观估分约 42/100。前人 11，GPT 16，Claude 15，未计入 58。双端近 Kerr 和寻找稳定裸奇点两条路线单列。](progress.svg)](progress.md)
+
+**[逐项分值、引用与折算方法](progress.md)**　[放大条形图](progress.svg)　·　灰色为前人，暗绿为 GPT，橘色为 Claude。七项权重反映对这条路线的主观判断。约 42/100 不能解读成已证明原题的 42%。下面第 3 节的四项关键输入都还没有在原题范围内证完。
 
 ## 原题要求什么
 
@@ -97,6 +105,31 @@ $$
 2. **慢类的长期动力学估计。** [丁22](Claude/work/OP56-025-跨模型接力-20261230/R2/丁22.md) 与[丁24](Claude/work/OP56-025-跨模型接力-20261230/R2/丁24.md) 记录了模型轨道离开后又返回的现象。可先严格判定循环解每周期的净增量，再控制从模型到真空演化的误差。数值试验未找到也未排除永久慢解。
 3. **直接从弱延拓图得到定量覆盖。** 给出跨越焦散和回返后仍可用的光束宽度、角向导数代价与标号测度下界，或找到不依赖这类光束的新判据。
 4. **真空张量的传播估计。** 可先在 pp 波背景检验[子22](Claude/work/OP56-025-跨模型接力-20261230/R2/子22.md) 的带权能量误差能否跨尺度求和，再处理弯曲截面、细尺度系数和联络旋转。[末次更正 §3](Claude/work/OP56-025-跨模型接力-20261230/状态.md) 给出公式和核查顺序。
+
+## 项目难度 / Difficulty in our project
+
+**Layer 6-high（114–120）**。评分针对 Christodoulou 表述的完整原题。要在一般、无对称限制的渐近平坦真空初值上判断泛型不可延拓性，包括单端坍缩的情形。需要处理的延拓允许度量连续非退化、联络仅局部平方可积。近 Kerr 或特征初值下的局部结论只覆盖其中一部分。
+
+| 评分记录 | 历史难度 | 评分范围 |
+|---|---:|---|
+| [12 月 24 日题表](https://github.com/SRestia/ai-for-math-research/blob/fad398bbd5c56c1dfb1dac96b47483407a8341be/catalog/layer-6.md?plain=1#L41) | 118/120 | 当时的选题分，保留作历史记录 |
+| [12 月 26 日 GPT 复评](https://github.com/SRestia/ai-for-math-research/blob/main/docs/archive.md#强宇宙监督猜想) | **117/120** | 52 题复评中的第 52 题。综合考虑一般初值的演化、内部奇性和弱正则性门槛 |
+| [12 月 26 日 Claude 独立复评](Claude/work/OP56-025-独立复评-20261226/复评.md) | **114/120** | 估计区间 108–118。计入一般大初值的困难，未要求证明完整的黑洞终态分类 |
+
+原文没有指定泛型拓扑。Claude 复评时用加权 Sobolev 拓扑和开稠密集，后续研究采用上文所述的加权光滑拓扑和 Baire 剩余集。两份复评分别保留。分数是项目的主观估计，前人已完成多少、可用工具和实际用时都不改变历史难度。剩余障碍和证明验收另记。
+
+**Both assessments place the full Christodoulou conjecture in layer 6-high.** GPT gave **117/120** and Claude **114/120**. The source leaves the topology for genericity open. We keep the estimates separate and state the convention used in the research above. The scores refer to the difficulty of the full problem before a solution. The conjecture remains open.
+
+| 层级 / Layer | 分数 / Score | 参照 / Examples |
+|---|---|---|
+| 1 | 1–20 | 课程习题 · Textbook exercises |
+| 2 | 21–40 | 竞赛题 · Olympiad problems |
+| 3 | 41–47 / 48–53 / 54–60 | 期刊问题栏 · Journal problem columns |
+| 4 | 61–67 / 68–73 / 74–80 | 10 阶射影平面的不存在性 · Nonexistence of a projective plane of order 10 |
+| 5 | 81–87 / 88–93 / 94–100 | 四色定理 · Four colour theorem |
+| 6 | 101–107 / 108–113 / **114–120** | 黎曼猜想 · Riemann hypothesis |
+
+第三层起，分数依次列出 low、medium、high。例子只用于说明尺度。[完整标尺 / Full scale](https://github.com/SRestia/ai-for-math-research#难度尺子与进度刻度)
 
 ## 续作索引
 

@@ -3,7 +3,9 @@
 
 **原题未解决，研究暂时暂停。** 截至 2026-12-30，尚无完整证明候选，也没有达到原题要求的反例。最接近原题的正面结果是**近固定旋转次极端双端 Kerr 的条件性结论**。一般真空初值能否满足所需条件，仍是主要障碍。
 
-**[项目难度 / Project difficulty](#项目难度--difficulty-in-our-project)　Layer 6-high**　·　GPT **117/120**　·　Claude **114/120**（2026-12-26）
+**[项目难度 / Project difficulty · v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)　117.7 · 6-high**　不贴线 / Outside the boundary band · [OP56-025](#项目难度--difficulty-in-our-project)
+
+**v1 旧评 / Earlier ratings**　**[项目难度 / Project difficulty](#项目难度--difficulty-in-our-project)　Layer 6-high**　·　GPT **117/120**　·　Claude **114/120**（2026-12-26）
 
 > [!IMPORTANT]
 > **欢迎任何人接着做 · Free to use and build on**
@@ -107,6 +109,14 @@ $$
 4. **真空张量的传播估计。** 可先在 pp 波背景检验[子22](Claude/work/OP56-025-跨模型接力-20261230/R2/子22.md) 的带权能量误差能否跨尺度求和，再处理弯曲截面、细尺度系数和联络旋转。[末次更正 §3](Claude/work/OP56-025-跨模型接力-20261230/状态.md) 给出公式和核查顺序。
 
 ## 项目难度 / Difficulty in our project
+
+**[v2 · 2026-12-30](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)**　OP56-025 · **117.7 · 6-high**，不贴线，非虚值。Claude 114.2，GPT 121.1。两方分数分别保留，单方超过 120 不足以进入虚值区。紧 Cauchy 面版本 Q0502 单独评分。
+
+The [v2 catalogue](https://github.com/SRestia/ai-for-math-research/blob/main/catalog/scores-v2.md) rates the full asymptotically flat vacuum problem at **117.7 · 6-high**, outside the two-point boundary band. This project estimate leaves the conjecture open. The compact Cauchy surface problem has its own record, Q0502.
+
+### v1 原始评级与分档 / Original ratings and scale
+
+下列旧评及早期研究记录沿用 v1。两版不能直接换算。The ratings below use v1 and cannot be compared numerically with v2.
 
 **Layer 6-high（114–120）**。评分针对 Christodoulou 表述的完整原题。要在一般、无对称限制的渐近平坦真空初值上判断泛型不可延拓性，包括单端坍缩的情形。需要处理的延拓允许度量连续非退化、联络仅局部平方可积。近 Kerr 或特征初值下的局部结论只覆盖其中一部分。
 

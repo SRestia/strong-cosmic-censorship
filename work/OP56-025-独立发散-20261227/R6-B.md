@@ -1,6 +1,6 @@
 # R6 B　慢扩张波上的局部重合
 
-UTC 17:04:10 接席，17:06:23 收到立即停止指令。按 [原题](../OP56-025-GPT标准轮-20261227/R1-全局审视.md) 和 [Dafermos–Luk 猜想 3](https://arxiv.org/pdf/1710.01722#page=21)。
+按 [原题](../OP56-025-GPT标准轮-20261227/R1-全局审视.md) 和 [Dafermos–Luk 猜想 3](https://arxiv.org/pdf/1710.01722#page=21)。
 
 沿用 [R5-B §§1–3、5](R5-B.md) 的转动真空平面波初图，\(0<a<1/2,\ H\asymp u^{2a}I,\ \beta=1-2a\)。令 \(\tau=u^\beta/\beta\)。类空性给
 \[

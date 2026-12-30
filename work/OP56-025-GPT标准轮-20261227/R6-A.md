@@ -1,6 +1,6 @@
 # R6 A 席｜有限双零区域、终端交角与完整发展中的第一次离开
 
-2026-12-27 06:57:37 UTC 领题，06:59:11–07:59:11 为本轮负责人调度。原题及拓扑按 [R1-全局审视](R1-全局审视.md)。本轮优先处理从人为的比较区域到完整 MGHD 的逻辑，并核对哪些外部工作真正能提供输入。
+原题及拓扑按 [R1-全局审视](R1-全局审视.md)。本轮优先处理从人为的比较区域到完整 MGHD 的逻辑，并核对哪些外部工作真正能提供输入。
 
 ## 1. 一个无长端要求的转向论证
 
@@ -83,7 +83,7 @@ $\big(\int_{z_-}^0 A\,\int_{v_i}^0D\big)^{1/2}$。无需在交角处假设连续
 
 ## 3. 任意弱延拓提供所需横向线
 
-这一步在 [OpenAI, Generic Future Inextendibility with Square-Integrable Connection Near a Fixed Kerr Spacetime，Lemma 3.2、Proposition 3.4](https://github.com/openai/math/tree/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026) 已有相空间证明。按交接处保存的 [原文转写](../../Claude/work/OP56-025-独立标准轮-20261226/refs/openai/kerr.txt) 阅读。这里记录只用一侧 $\Gamma\in L^1$ 的简短版本，以免依赖全篇其它部分。
+这一步在 [OpenAI, Generic Future Inextendibility with Square-Integrable Connection Near a Fixed Kerr Spacetime，Lemma 3.2、Proposition 3.4](https://github.com/openai/math/tree/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026) 已有相空间证明。据[原文](https://raw.githubusercontent.com/openai/math/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/paper.pdf) 阅读。这里记录只用一侧 $\Gamma\in L^1$ 的简短版本，以免依赖全篇其它部分。
 
 考虑候选未来严格类时出口；任一真开延拓至少给未来或过去一侧此类出口，用小图内分段严格类时路连内外点取首退即得。取第一离开图 $t=f(\xi)$，其下图在 $M$ 中，固定底面及邻域落在 $I^+_M(\Sigma)$。只需一固定窄直锥的速度 $\epsilon$ 及其 Lipschitz 图界 $L$，使 $4L\epsilon<1$。这些标准图性质来自上引 Lemma 3.2。关键为连内点的固定端点类时同伦：起始一条全在 $M$ 中时，全族留在 $M$，因为每个留在 $M$ 中的成员都在同一个内紧因果菱形内。以竖线和折线作同伦即可给窄锥的首次离开图 Lipschitz 界。§1.2 的连接只需要这些严格窄锥内的直线，不需要连续度量的一般推前性质。
 
@@ -234,7 +234,7 @@ $D's$ 连续至末层，一阶导数有界，由 $a$ 的二阶切向界及 $\par
 
 ### 7.1 近固定 Kerr 的比较楔确实能给出上界和首次分类
 
-[OpenAI 预印本](https://github.com/openai/math/tree/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026) 定义 1.1 和定理 1.2 讨论的是完整 MGHD、未来、局部平方可积联络。其 §2.2、命题 2.2、2.3 正是 (5) 型比较发展及全部有限寿命测地线分类。按交接保存的 [原文](../../Claude/work/OP56-025-独立标准轮-20261226/refs/openai/kerr.txt) 第 7–10 页核对如下。这里把该文作为外部结果引用，部分关键背景依赖该文 [22]、[23] 同行预印本，本轮未独立核实两份伴随稿的证明。
+[OpenAI 预印本](https://github.com/openai/math/tree/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026) 定义 1.1 和定理 1.2 讨论的是完整 MGHD、未来、局部平方可积联络。其 §2.2、命题 2.2、2.3 正是 (5) 型比较发展及全部有限寿命测地线分类。据[原文](https://raw.githubusercontent.com/openai/math/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/paper.pdf) 第 7–10 页核对如下。这里把该文作为外部结果引用，部分关键背景依赖该文 [22]、[23] 同行预印本，本轮未独立核实两份伴随稿的证明。
 
 - $a_\infty=q_0e^{-\kappa(u+w)}A$，$A^{\pm1},h^{\pm1}$ 在固定角图有一致 $H^6$ 界，且全柱面为比较发展内唯一拼接截面。柱面完备，两端同时置 $z=-e^{-\kappa u},v=-e^{-\kappa w}$ 时，交叉系数 $q_0A/\kappa^2$ 有界，所以 (1) 成立。即使不调用其角点零测结论，也可用 §1.3。
 - 固定任意有限 $u$ 段，只改 $v=-e^{-\kappa w}$，(7) 中 $a=q_0e^{-\kappa u}A/\kappa$。文中 (2.3)–(2.6) 的 $a_\infty^{-1}\partial_w b$ 角 $H^5$ 界给出 $\partial_v b$ 的所需角界。$\partial_u h,\partial_u\log a$ 角 $H^4$，$\partial_u b,\partial_u(\partial_u+b\cdot D)\log a$ 角 $H^2$，结合固定角图的 Sobolev 嵌入，展开后得 $a$ 的切向二阶界。$\tfrac12\partial_w h$ 及 $\partial_w\log A$ 有 $q_0e^{-\kappa(u+w)}+g_1(w)$ 乘常数的统一包络，$g_1$ 的单位格上确界可和。变量替换后正好是 $K,\partial_v\log a$ 的 $L^1_v L^\infty_{u,y}$ 界。因此 §5.1 其余条件成立。对向排序该文 §2.2 也明说可用相应标号。
@@ -598,7 +598,7 @@ $|g(\nabla_X X,T')|=|K'(X,X)|$ 和取模平方可得
 
 ### 10.5 OpenAI 型两解信号确实给出 (28)，只需固定振幅和 $p=2$
 
-使用 [OpenAI 原稿](../../Claude/work/OP56-025-独立标准轮-20261226/refs/openai/kerr.txt) 的命题 2.2、2.3、引理 2.4、命题 4.1、定理 5.1、命题 6.1–6.3 和 7.3。这里不需要调整振幅取得 $p>1$ 的加强。设 $d$ 为该文强空间中满足相应假设的任一背景，$D$ 为引理 2.4 种子邻域中任意小的有理球，闭包有余量，并小到使 $\mu_d$ 密度比小于 $1.01$。其 §7 用 $O$ 的地方均改为 $D$。固定 $B$，以下常数可依赖 $d,D,B$，不需随 $d$ 统一。
+使用 [OpenAI 原稿](https://raw.githubusercontent.com/openai/math/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/paper.pdf) 的命题 2.2、2.3、引理 2.4、命题 4.1、定理 5.1、命题 6.1–6.3 和 7.3。这里不需要调整振幅取得 $p>1$ 的加强。设 $d$ 为该文强空间中满足相应假设的任一背景，$D$ 为引理 2.4 种子邻域中任意小的有理球，闭包有余量，并小到使 $\mu_d$ 密度比小于 $1.01$。其 §7 用 $O$ 的地方均改为 $D$。固定 $B$，以下常数可依赖 $d,D,B$，不需随 $d$ 统一。
 
 取裁掉边缘的 $D_0$，$\mu_d(D_0)>.95\mu_d(D)$。第 6 节的共同数值终态在每个 $v\in T+J_0$ 的六维规范体积是 $\mu_d(D_0)$，两解的反向图都单射地进入 $D$，并各自保持规范体积。余弦有利的 $v$ 长度大于 $|J_0|/2$，在这些层上处处
 \[
@@ -671,7 +671,6 @@ $.237\,|J_0|\mu_d(D)$。在这一步先选整片参数意义下的**一个**背�
 对重切球裁去边缘直接取 $D_0$，用其到原片的辛像作共同数值终态的原种子。原文命题 6.3 的反向图在原种子标号中 $C^1$ 近恒等，随后与原片到新片的命中图复合。所需后者只用一个固定紧相管，故两解均可保持命中在 $D$ 内，单射并保持截面相体积。实验中原片到新片的图连同顺序在固定紧管连续，足以保持所有观察均在新片之后。强扰动的连续像 $\Psi(d_T)$ 也趋 $\Psi(d)$。对于固定实验后对题面资料作的有限稳定性，此时直接用重切片之后的光滑紧管及其 MGHD，已经不需要找到附近题面资料的原强片。因而 §10.5 给 (28)，在强参数邻域套用 §10.4。
 
 **因此** (29) 对所述强时空的全部题面 Cauchy 重切片成立，所用外部依赖见 §§7、9、10。这个加强和 §9.5 并不矛盾：强背景像的饱和本身虽小，坏集测试的题面闭包内部甚至不能碰它。要解原题还须让所有这样可处理的背景像合起来稠密，或为它们的闭包外另造局部检验。单凭 (29) 的式面不能立即推出该闭包内的相对余集结论。下面加强证明中所用的开集。
-
 
 
 ## 12. 最终类别命题：在全部背景像的题面闭包内可直接取得余集
@@ -764,7 +763,6 @@ $J_{ijk}=\nabla_iK_{jk}-\nabla_jK_{ik}$。以题面端标号令
 在弱片上 $J$ 是环境曲率收缩一单位法向和三切向的 Codazzi 分量。由 (32) 及法向代数表达，嵌入切标架和法向的每一阶坐标导数均有 $O((R')^{-j})$ 界；弱片内在联络也有相应标度界。链式法则即给弱片 $|\nabla^{10}J|=O((R')^{-13})$，与 $H=\infty$ 矛盾。因此在原标号 $C$ 中的相对泛型双向不可延拓资料，其完整时空甚至**没有任何全端全阶强衰减的 AF Cauchy 片**。这一最后加强有 Shen 外部依赖。仅断言 $H=\infty$、不在空间微分同胚饱和及相对泛型不可延拓时，无需 Shen。
 
 
-
 ## 13. 交接时可直接用的最强表述及边界核查
 
 **局部闭类定理候选（上游依赖如下）。** 固定任一双端次极端旋转 Kerr 桥，在其全阶强资料空间中取充分小的 $p_{10}$ 邻域 $U$，预先选至两个时间方向均可用。强半范数按 OpenAI (1.1)，题面资料空间为 $X$，$C=\overline U^{\,X}$。则 $C$ 的相对余集中每个资料具有以下性质。
@@ -788,4 +786,4 @@ $J_{ijk}=\nabla_iK_{jk}-\nabla_jK_{ik}$。以题面端标号令
 若把本轮用于别席的光学或相量检验，先在一个强背景上确定统一的漏失比例，再证明该背景具有任意多可施加检验的细球，以 (33) 消去实验同时性。若仅能给出管内有限相量，而没有证明几乎每条有限线都进管，可用较弱的定量覆盖要求：在任一假定有 $.99$ 有限寿命占比的初相球上，可做检验的种子只要有 $>.01/c_*$ 的占比，Vitali 仍给矛盾。因而不必优先分类所有零测例外，甚至可以保留固定比例的未分类种子。但进入该比例的条件必须在每个可能的坏集球上核实，单个全局固定球的高占比不够。
 
 
-**R6 停点。** 2026-12-27 UTC 06:59:11 起，约 07:59 收笔，按负责人自然经过约 60 分钟。中间一次上下文压缩，已按调度包含在经过时间，无另补时的真实故障。最强候选见 §§12–13，首次分类及双零端接合见 §§1–6，固定拓扑全域仍缺 §13 末段的源背景稠密性。未启动后续轮或终审。
+**R6 停点。** 最强候选见 §§12–13，首次分类及双零端接合见 §§1–6，固定拓扑全域仍缺 §13 末段的源背景稠密性。

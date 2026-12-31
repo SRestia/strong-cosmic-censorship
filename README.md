@@ -1,11 +1,12 @@
 # OP56-025 · 强宇宙监督猜想
 **Strong cosmic censorship · Christodoulou formulation · Open**
 
-**原题未解决，研究暂时暂停。** 截至 2026-12-30，尚无完整证明候选，也没有达到原题要求的反例。最接近原题的正面结果是**近固定旋转次极端双端 Kerr 的条件性结论**。一般真空初值能否满足所需条件，仍是主要障碍。
+`数学相对论` `真空演化`　[项目难度 v2](#项目难度--difficulty-in-our-project) **117.7 · 6-high**　·　所引表述约 9 年（2017–2026）
 
-**[项目难度 / Project difficulty · v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)　117.7 · 6-high**　不贴线 / Outside the boundary band · [OP56-025](#项目难度--difficulty-in-our-project)
+[全部研究档案](https://github.com/SRestia/ai-for-math-research#研究档案)　·　[杨–米尔斯](https://github.com/SRestia/yang-mills-attempt-2026-12)　·　[二元哥德巴赫](https://github.com/SRestia/goldbach-attempt-2026-12)
 
-**v1 旧评 / Earlier ratings**　**[项目难度 / Project difficulty](#项目难度--difficulty-in-our-project)　Layer 6-high**　·　GPT **117/120**　·　Claude **114/120**（2026-12-26）
+> [!NOTE]
+> **原题未解，研究暂停。** 截至 2026 年 12 月 30 日，候选论证只涉及一类接近 Kerr 解的特殊初值。一般真空初值能否满足所需的光束、蓝移和传播估计，仍是主要障碍。
 
 > [!IMPORTANT]
 > **欢迎任何人接着做 · Free to use and build on**
